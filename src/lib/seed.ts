@@ -1,21 +1,39 @@
 import { getDb, saveDb } from "./db";
 
 const SEED_JOBS = [
-  { title: "Senior Full-Stack Engineer", team: "Engineering", location: "San Francisco, CA", description: "Build and maintain core platform features." },
-  { title: "Backend Engineer", team: "Engineering", location: "San Francisco, CA", description: "Design scalable backend systems and APIs." },
-  { title: "DevOps Engineer", team: "Engineering", location: "Remote", description: "Manage CI/CD pipelines and cloud infrastructure." },
-  { title: "Frontend Engineer", team: "Engineering", location: "New York, NY", description: "Create beautiful, performant user interfaces." },
-  { title: "Product Manager", team: "Product", location: "San Francisco, CA", description: "Define product strategy and roadmap." },
-  { title: "Product Designer", team: "Product", location: "New York, NY", description: "Design intuitive user experiences." },
-  { title: "Research Scientist", team: "AI Research", location: "San Francisco, CA", description: "Advance the state of the art in AI." },
-  { title: "ML Engineer", team: "AI Research", location: "London, UK", description: "Build and optimize machine learning systems." },
-  { title: "Account Executive", team: "Sales", location: "New York, NY", description: "Drive enterprise sales and partnerships." },
-  { title: "Sales Development Representative", team: "Sales", location: "Remote", description: "Generate and qualify leads." },
-  { title: "Content Marketing Manager", team: "Marketing", location: "San Francisco, CA", description: "Create compelling content to grow the brand." },
-  { title: "Growth Lead", team: "Marketing", location: "Remote", description: "Drive user acquisition and retention." },
-  { title: "People Operations Lead", team: "Operations", location: "San Francisco, CA", description: "Build a world-class team culture." },
-  { title: "Financial Analyst", team: "Finance", location: "San Francisco, CA", description: "Financial planning and analysis." },
-  { title: "Security Engineer", team: "Security", location: "San Francisco, CA", description: "Protect systems and ensure compliance." },
+  // Creative & Design
+  { title: "Senior Experience Designer", team: "Creative & Design", location: "Paris, France", description: "Craft immersive brand experiences across physical and digital touchpoints." },
+  { title: "Art Director", team: "Creative & Design", location: "Tokyo, Japan", description: "Lead visual direction for campaigns and brand identity projects." },
+  { title: "Motion Designer", team: "Creative & Design", location: "Saigon, Vietnam", description: "Create captivating motion graphics and animated content." },
+  { title: "3D Artist", team: "Creative & Design", location: "Shanghai, China", description: "Design stunning 3D visuals for immersive experiences." },
+  { title: "Visual Designer", team: "Creative & Design", location: "Paris, France", description: "Shape the visual language across all brand outputs." },
+
+  // Production
+  { title: "Senior Producer", team: "Production", location: "Paris, France", description: "Oversee end-to-end delivery of creative projects." },
+  { title: "Executive Producer", team: "Production", location: "Tokyo, Japan", description: "Lead large-scale productions and client relationships." },
+  { title: "Production Coordinator", team: "Production", location: "Saigon, Vietnam", description: "Coordinate schedules, budgets, and resources across projects." },
+  { title: "Post-Production Supervisor", team: "Production", location: "Shanghai, China", description: "Manage post-production workflows and quality." },
+
+  // Strategy
+  { title: "Brand Strategist", team: "Strategy", location: "Paris, France", description: "Develop brand positioning and creative strategies." },
+  { title: "Cultural Strategist", team: "Strategy", location: "Tokyo, Japan", description: "Identify cultural trends and translate them into brand opportunities." },
+  { title: "Content Strategist", team: "Strategy", location: "Saigon, Vietnam", description: "Define content frameworks and storytelling approaches." },
+
+  // Technology
+  { title: "Creative Technologist", team: "Technology", location: "Paris, France", description: "Bridge creative vision and technical execution." },
+  { title: "Frontend Developer", team: "Technology", location: "Saigon, Vietnam", description: "Build interactive web experiences and microsites." },
+  { title: "WebGL / Three.js Developer", team: "Technology", location: "Shanghai, China", description: "Develop real-time 3D web experiences." },
+  { title: "Full-Stack Developer", team: "Technology", location: "Tokyo, Japan", description: "Build and maintain platforms and internal tools." },
+
+  // Business Development
+  { title: "Business Development Manager", team: "Business Development", location: "Shanghai, China", description: "Grow client portfolio and identify new opportunities." },
+  { title: "Partnerships Lead", team: "Business Development", location: "Paris, France", description: "Build strategic partnerships with brands and platforms." },
+  { title: "Account Manager", team: "Business Development", location: "Tokyo, Japan", description: "Nurture client relationships and drive project success." },
+
+  // Operations & People
+  { title: "Head of People & Culture", team: "Operations & People", location: "Paris, France", description: "Shape company culture and talent strategy." },
+  { title: "Studio Manager", team: "Operations & People", location: "Saigon, Vietnam", description: "Ensure smooth day-to-day studio operations." },
+  { title: "Finance & Operations Analyst", team: "Operations & People", location: "Tokyo, Japan", description: "Support financial planning and operational efficiency." },
 ];
 
 export async function seedDatabase(): Promise<number> {
